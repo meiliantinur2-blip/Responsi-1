@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Klinik</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <h2 class="logo"> </h2>
+
+    <ul class="menu">
+      <li id="menuSchedule">Jadwal</li>
+      <li id="menuEmployees">Pegawai</li>
+      <li id="menuPatients" class="active">Pasien</li>
+      <li id="menuVisits">Kunjungan</li>
+      <li id="menuStatistics">Statistik</li>
+      <li id="menuReports">Laporan</li>
+      <li id="menuPrice">Harga</li>
+      <li id="menuSettings">Pengaturan</li>
+    </ul>
+  </aside>
+
+  <main class="content">
+
+    <header class="topbar">
+      <h1 id="pageTitle">Profil Pasien</h1>
+      <button class="btnEditTop">EDIT</button>
+    </header>
+
+    <div id="pageContent">
+
+      <section class="grid">
+
+        <div class="card profileCard">
+          <img src="https://i.pravatar.cc/150?img=5" class="avatar">
+          <h2 id="namaPasien">Meili</h2>
+          <p class="small">+62 888 1234 5678</p>
+          <p class="small">mei114@mail.com</p>
+        </div>
+
+        <div class="card">
+          <h3>Informasi Umum</h3>
+          <p><b>Tanggal Lahir:</b> <span id="dob">23 Juli 1994</span></p>
+          <p><b>Alamat:</b> <span id="alamat">Yogyakarta</span></p>
+          <p><b>Tanggal Registrasi:</b> <span id="reg">Kamis, 25 Mei</span></p>
+        </div>
+
+        <div class="card">
+          <h3>Anamnesis</h3>
+          <p><b>Alergi:</b> Kacang, serbuk sari</p>
+          <p><b>Penyakit:</b> Asma</p>
+          <p><b>Golongan Darah:</b> A+</p>
+          <p><b>Riwayat Penyakit:</b> Virus Corona</p>
+        </div>
+
+
+        <div class="card full">
+          <h3>Data Pemeriksaan</h3>
+
+          <form id="formData">
+            <input type="text" id="nama" placeholder="Nama Pemeriksaan" required>
+            <input type="text" id="hasil" placeholder="Hasil Pemeriksaan" required>
+            <button type="submit" class="btnPrimary">Tambah Data</button>
+          </form>
+
+          <table>
+            <thead>
+              <tr>
+                <th>No</th>
+                <th>Nama Pemeriksaan</th>
+                <th>Hasil</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="tabelBody"></tbody>
+          </table>
+        </div>
+
+      </section>
+
+    </div>
+
+  </main>
+
+  <div id="modalEdit" class="modal">
+    <div class="modalBox">
+      <h2>Edit Data Pemeriksaan</h2>
+      <input type="text" id="editNama" placeholder="Nama Pemeriksaan">
+      <input type="text" id="editHasil" placeholder="Hasil Pemeriksaan">
+      <button id="btnUpdate" class="btnPrimary">Simpan Perubahan</button>
+      <button class="close">Batal</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

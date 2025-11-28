@@ -1,0 +1,180 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: Poppins, Arial;
+  background: #f8f9fb;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  background: linear-gradient(#e43ec0, #4375c1);
+  color: rgb(20, 20, 30);
+  padding: 20px;
+  position: fixed;
+}
+
+.logo {
+  letter-spacing: 2px;
+}
+
+.menu {
+  margin-top: 40px;
+  list-style: none;
+  padding: 0;
+}
+
+.menu li {
+  padding: 12px 5px;
+  margin: 6px 0;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.menu .active,
+.menu li:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* MAIN CONTENT */
+.content {
+  margin-left: 260px;
+  padding: 20px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btnEditTop {
+  padding: 8px 16px;
+  border-radius: 50px;
+  background: #c665d1;
+  color: rgb(197, 57, 183);
+  border: none;
+}
+
+/* GRID CARD */
+.grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: rgb(243, 240, 240);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.full {
+  grid-column: span 3;
+}
+
+/* PROFILE CARD */
+.profileCard {
+  text-align: center;
+}
+
+.avatar {
+  width: 100px;
+  border-radius: 50%;
+}
+
+.small {
+  margin: 4px;
+  color: #555;
+}
+
+/* FORM */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.btnPrimary {
+  background: #b457ad;
+  color: white;
+  padding: 10px;
+  border: none;
+  width: 100%;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: center;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+button.edit {
+  background: orange;
+  border: none;
+  padding: 6px;
+  border-radius: 5px;
+  color: black;   /* ← WARNA TOMBOL EDIT DIGANTI HITAM */
+}
+
+button.delete {
+  background: red;
+  border: none;
+  padding: 6px;
+  border-radius: 5px;
+  color: white;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.4);
+}
+
+.modalBox {
+  width: 300px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 120px auto;
+}
+
+.close {
+  background: gray;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .full {
+    grid-column: span 1;
+  }
+  .sidebar {
+    display: none;
+  }
+}
